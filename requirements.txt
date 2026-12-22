@@ -1,0 +1,7 @@
+gymnasium[classic-control]>=1.0
+torch>=2.0
+wandb>=0.17
+moviepy
+matplotlib
+pandas
+numpy

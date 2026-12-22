@@ -1,0 +1,8 @@
+CMPS458 Reinforcement Learning, Fall 2026
+Assignment 4: Policy Gradient (A2C, SAC, PPO)
+
+Team members:
+1. Ahmed Wael Mohamed - ID: 1220162
+2. Mohamed Ahmed Sayed - ID: 1220140
+
+Weights & Biases project: https://forge.coreweave.com/wandb/mohamed-awad05-cairo-university/CMPS458-Assignment4
